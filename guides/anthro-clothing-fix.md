@@ -1,0 +1,104 @@
+# Father Maow's Anthro Clothing Fix - the full rundown
+
+[Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3837727926) - [All guides](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
+
+---
+
+Everything that didn't fit on the Workshop page - every helper rule, every modded-clothing detail and every gap I know about. Grab a drink, this one's long as fuck.
+
+## Why the fur clipped
+
+Build 42 decides what a piece of clothing hides using "mask" images, basically a stencil of which bits of the body go away under it. Anthro Survivors' fur bodies have their own texture layout, but they were using the human body's masks. So the game hid the wrong patches of fur - leg and arm fur poked through trousers and jackets, and some fur under clothes just vanished at random.
+
+The second problem is sneakier. T-shirts, socks, most shoes, dresses and a bunch of other clothes have no 3D model at all. The game paints them straight onto the human body hidden inside your fur, and wherever that human body is bigger than the fur (pecs, shoulders, feet), the painted shirt shows through in patches. Yes, there is a human in there. No, we don't talk about it.
+
+## What it does
+
+- Gives every Anthro Survivors fur body masks that match its own layout. Jeans, jackets, hoodies, jumpers, anything with its own 3D model, now hides the fur it covers. (Dog and Jackal use the Wolf body and Leggy uses the Fox body, so they're covered too.)
+- Tails stay outside trousers, skirts and coats. Nobody wants a tail stuffed down their pants.
+- For painted clothes, it puts hidden helper items on your character that hide the fur under the body parts that garment fully covers, so the painted garment shows clean.
+- Includes a MauzyMice add-on that covers both the male and the female MauzyMice body.
+- New in 1.1.0 - the helpers also know clothing from Tomb's Wardrobe - Alternative (and its Vanilla variant), Spongie's Clothing and Spongie's Open Jackets.
+- No options, nothing to configure. Enable it and go nuts.
+
+## The hidden helpers
+
+The body is split into 13 zones - chest, waist, belt, crotch, left and right arm, left and right hand, left and right leg, left and right foot, and a dress zone (the skirt panel and shoulder band). Each zone has one helper. A helper only goes on while you wear something that paints that zone almost completely, at least 97% of it. Anything less, and the fur stays.
+
+What that looks like in practice -
+
+- **T-shirt** - hides the chest and belly. The sleeves only cover about 44% of the arm, so arms are left alone, but T-shirts and polos do hide the fur on the upper half of the upper arm, so short sleeves look solid instead of patchy.
+- **Socks and shoes** - hide both feet.
+- **Tank top** - hides waist and hips. It only covers 64% of the chest, so the chest stays fur.
+- **Sleeved tops** (anything that hides an arm) - also hide the chest and shoulder band.
+- **Shorts** - fur on the upper thigh counts as part of the crotch, so shorts hide it (and trousers still do).
+- **Knee skirts and knee dresses** - hips, crotch and the thigh band. Long skirts, long dresses and long johns hide every leg zone.
+- **Sweaters, hoodies and jackets with no trousers** - no more see-through gaps at the hips under the hem when you move.
+- **Cuffed trousers with shoes** - the gap between cuff and shoe shows fur, not a white human ankle. Cursed ankle, gone.
+
+Helpers also work in the character creation preview. Humans get none, so picking the human species changes nothing.
+
+You will never see a helper. They weigh nothing, give no insulation, wind, water, bite or scratch protection, don't change your speed, can't get holes, aren't listed in your inventory and can't be moved or dropped. They save with your character like any other worn item.
+
+## Clothing from other mods
+
+- Masks work for any modded garment that declares which body parts it hides.
+- **Tomb's Wardrobe - Alternative** and its Vanilla variant - painted items (bodysuits, catsuits, jeans, shorts, dresses, underwear, tights) and the modelled stuff that declares no masks (leather jackets, leather pants, tac pants, trench coats, pleated skirts) now hide the fur they cover.
+- **Spongie's Clothing** and **Spongie's Open Jackets** - painted items only. Spongie's modelled items are unchanged.
+- Modded garments are measured separately for male and female wearers, because the two can differ. (Tomb's female leather jacket sleeves stop about 3 cm short of the wrist, for example, so the female version leaves the arm fur alone.)
+- Sleeved tops from mods it doesn't know are spotted by where they take blood (both upper arms) and get the chest and shoulder helpers.
+- Entries for clothing mods you don't run do nothing. No files from any of these mods are shipped or changed.
+
+The Tomb's and Spongie's support is new in 1.1.0. If a garment from those mods still looks fucked, tell me which one on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
+
+## The MauzyMice add-on
+
+This Workshop item has a second mod in it - **Father Maow's Anthro Clothing Fix - MauzyMice**. It gives masks to both the male and the female MauzyMice body. It needs Anthro Survivors, [Father Maow's MauzyMice B42 Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3835892769) and the main patch. The female body comes from version 1.1 of the MauzyMice patch, and female MauzyMice made before that keep the male body until they pick the species again.
+
+## How to use
+
+1. Subscribe to [Anthro Survivors](https://steamcommunity.com/sharedfiles/filedetails/?id=2893930681) and this item.
+1. Enable Anthro Survivors (the Build 42 version) and Father Maow's Anthro Clothing Fix. Anthro Survivors stays above the patch.
+1. Playing MauzyMice? Also enable Father Maow's MauzyMice B42 Patch and "Father Maow's Anthro Clothing Fix - MauzyMice", on top of the main patch.
+1. Play. That's it.
+
+After the patch updates, quit the game completely and restart before judging the look. The game caches clothing masks.
+
+## What still shows
+
+Masks can do a lot. They cannot do everything.
+
+- The top of the paw rises above shoes. Shoes and socks are painted on the shorter human foot, and hiding more fur would open a see-through gap. Engine limit.
+- A sliver of fur where the tail meets the seat of your trousers (and, from the side, under shirts that paint the hips).
+- Partial tops - short sleeves and tank tops can still patch a little, a thin line can show at a short sleeve's hem, and a bandeau (48% of the chest) gets no helper.
+- Mid-calf skirts and dresses patch between the knee and the hem. Underwear worn alone patches on about 1 cm of the hips.
+- A hi-vis or bullet vest worn with the default "Pants", suit or sheepskin trousers and nothing on the upper arms loses the shoulder fur. Known gap.
+- Modded partial and open stuff (open jackets, open bodysuits, bandeaus, corsets, micro skirts) only hides what it fully covers. Tomb's bodysuit still patches at the waist, a female in Tomb's leather jacket shows fur inside the sleeves at the wrists, and Tomb's open leather jacket shows your fur chest through the opening, on purpose.
+- Clothes keep the human body's proportions - a painted sleeve is a human arm wide, a skirt sits on human thighs. On Anthro Survivors species of the same gender that's within 1-5 mm.
+- Hats, helmets and face masks aren't touched. Ears go through hats, and masks can't fix that. For muzzles through face masks, grab [[B42] Anthro Masks](https://steamcommunity.com/sharedfiles/filedetails/?id=2966972794).
+
+## Multiplayer
+
+- Server and every player need it, because each player's game draws every other character with its own copy.
+- Add the patch to Mods= and WorkshopItems= next to Anthro Survivors, plus the MauzyMice add-on and the MauzyMice patch if your server runs MauzyMice.
+- The server puts the helpers on and takes them off (checked for each player about every 15 ticks) and sends them to everyone, so you all look the same to each other.
+- Server and players must run the same version. 1.1.0 changed the helper data, so update the server and players together.
+- Anthro Survivors turns off species choice in character creation in Build 42 multiplayer. You pick your species in the window that opens after you spawn.
+
+## Saves
+
+Safe to add to an existing save. Removing it leaves the helpers behind as unknown items in the save, so back the save up first if you're gonna pull it.
+
+## Compatibility
+
+- Build 42 only, 42.20 or newer. Built and tested on 42.21.
+- Requires [Anthro Survivors](https://steamcommunity.com/sharedfiles/filedetails/?id=2893930681). Only anthro characters are changed. Humans are untouched.
+- Tomb's Player Body and similar - masks come from the vanilla bodies, but modded garments are also measured on Tomb's body when it's installed. Expect 1-2 cm more poke-through there.
+- Anthro Survivors - More Species is not covered here, because its author doesn't allow reposting edited files without permission. Other species add-ons aren't covered yet either.
+- Works on Linux and Steam Deck, and with the "simple clothing textures" option on.
+
+Mod IDs - FatherMaowsAnthroClothesFix, FatherMaowsAnthroClothesFix\_MauzyMice
+
+## Credits
+
+Anthro Survivors by Wolf and Jackal. MauzyMice by MAUZYMICE. Clothing patch by ojinyx. No models or textures from either mod are included. The clothing files are edited copies of Anthro Survivors files under its BSD licence, and that notice ships with the mod.
