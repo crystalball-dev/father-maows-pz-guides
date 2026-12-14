@@ -1,6 +1,8 @@
 # Father Maow's Bad Trip - the full guide
 
-[Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3624765239) - [All guides](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
+[Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3624765239) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
+
+**On the Workshop right now:** 2.1.1, for Build 42
 
 ---
 
@@ -20,7 +22,7 @@ Everything the Workshop page couldn't fit. Every effect, every timing, every num
 
 ## The trips - LSD, mushrooms, MDMA
 
-N&amp;C writes all three into the same counter, so Bad Trip notes which one you took at the moment you eat or take it (LSD, either mushroom item, MDMA). Anything it doesn't recognise, or a trip already running when you load a save, gets the LSD look.
+N&amp;C writes all three into the same counter, so Bad Trip notes which one you took at the moment you eat or take it (LSD, either mushroom item, MDMA). On a server the server notes it and tells your game, and it's kept with your character, so it sticks through a reload or a reconnect. Anything it doesn't recognise gets the LSD look.
 
 ### The timeline
 
@@ -105,27 +107,44 @@ N&amp;C's overdose lines are its own amount counters, out of 1440 -
 
 **Narcan** - clearing an opioid overdose snaps the tunnel open in about a second of real time, with one cold flash (never a flicker) and a hard heartbeat at the edges. Narcan only clears opioids.
 
-**Fatal overdose** (sandbox, off by default) - N&amp;C never kills you on an overdose. With this on, staying over the line for the set number of game minutes (default 30, anywhere from 5 to 240) kills the character. The tunnel closes over the whole allowed time, narrowing to a pinhole on your character, and the screen goes fully black for the last fifth. (so, at the default 30, that's the last 6 minutes in the dark.)
+**Fatal overdose** (sandbox, off by default) - N&amp;C never kills you on an overdose. With this on, staying over the line for the set number of game minutes (default 30, anywhere from 5 to 240) kills the character. The tunnel closes over the whole allowed time, narrowing to a pinhole on your character, and the screen goes black over the last quarter, fully black about a game minute before the end. (so, at the default 30, it starts going dark around minute 22.)
 
-- Narcan resets the clock for opioids, but only when no other drug is over its line. Speedballing your way past the safety net doesn't work.
-- The clock keeps running while you sleep.
-- It survives a reload mid-overdose.
-- An overdose you stop feeding clears by itself in roughly 20 to 30 game minutes, so at the default 30 only a sustained binge kills you.
-- 30 game minutes is about 75 real seconds at normal speed. Not a lot of time to find the Narcan.
+- The server decides which drugs can kill, one switch each - benzos, cocaine (and crack), meth (and speed and Ritalin), MDMA, opioids, steroids. All six by default. A drug that can't kill still gets N&amp;C's tunnel, just never the blackout.
+- One dose before a deadly line your character says "One more of these and I'm done...". It counts by the dose you just took - pill, sniff, line, pipe or needle. Heroin hits twice as hard as oxy, so that warning comes after the fourth one, not the ninth.
+- Past the line your character says it out loud, with a red "Overdosing" halo, at the first minute over the line, halfway, and when it starts going dark (minutes 1, 15 and 21 at the default 30). That comes from the server, so you get it even with every screen effect off. The server can switch the warnings off.
+- Narcan stops the clock when opioids were the only deadly drug over the line. If something else is still over its line, the clock keeps going, so speedballing your way past the safety net doesn't work. Unless the server turns on **Narcan restarts the overdose clock** - then Narcan always gives you the full time again.
+- The clock is the server's. Your game gets the count every game minute, and the tunnel and blackout follow it, so the screen is black before you die, not after. Reconnect halfway through and it carries on from the server's count, not from zero.
+- It survives a reload or a reconnect mid-overdose.
+- A full overdose keeps the clock running for 30 to 40 game minutes after your last dose, the same for all six drugs. So at the default 30, one proper overdose kills you, unless it's opioids and you've got Narcan on you (N&amp;C's Narcan only works on whoever uses it, so a friend can't jab you). Barely slip over the line and stop right there, and it can still clear in time.
+- Want stopping to save people? Set the minutes above 40 (45 is a nice number). Then only the ones who keep dosing die.
+- It counts game minutes, so sleeping through it doesn't buy you anything. Sleep just gets you there faster.
+- The death screen tells you what got you ("You overdosed on heroin."), and so does the server log. If two drugs were over the line, it names the one the clock was running for.
+- At the wheel counts too. You die, the seat is free, and your friends get to explain the car to the next guy.
+- Characters in god mode don't overdose to death, and their clock doesn't run.
+- 30 game minutes is about 75 real seconds on a server with 1-hour days, just under 2 minutes with 1.5-hour days. Not a lot of time to find the Narcan.
+- Buckling a seat belt, moving your hotbar around or relogging doesn't reset it. Other mods can't either.
 
 ## Psychedelics make you drunk
 
-Sandbox, off by default. While LSD, mushrooms or MDMA are active, the game's normal drunkenness is held at a floor that follows the high - 90 deep in it, then 70, 40 and 20 as it runs down. You get the drunk walk and the bad driving, and N&amp;C's own benzo and opioid effects react to it too. It's checked every game minute, not while you're asleep.
+Sandbox, off by default. While LSD, mushrooms or MDMA are active, the game's normal drunkenness is held at a floor that follows the high - 90 deep in it, then 70, 40 and 20 as it runs down. It starts when N&amp;C's own effects do, about half an hour after a first dose, not the second it goes down. You get the drunk walk and the bad driving, and N&amp;C's own benzo and opioid effects react to it too. It's checked every game minute, not while you're asleep.
 
 ## Sandbox options
 
-Page - Father Maow's Bad Trip. All three are gameplay and run on the server.
+Page - Father Maow's Bad Trip. All gameplay, all run on the server.
 
 | Option | Default | Choices | What it changes |
 | --- | --- | --- | --- |
-| Psychedelics also make the character drunk | Off | On / Off | Holds drunkenness at 90 / 70 / 40 / 20 following the high on LSD, mushrooms or MDMA |
-| Overdoses can be fatal | Off | On / Off | Staying over the overdose line for the minutes below kills the character. Narcan resets the clock for opioids |
-| Game minutes over the overdose line before death | 30 | 5 to 240 | How long you get. The screen goes fully black in the last fifth |
+| Psychedelics also make the character drunk | Off | On / Off | Holds drunkenness at 90 / 70 / 40 / 20 following the high on LSD, mushrooms or MDMA, from when N&amp;C's effects start |
+| Overdoses can be fatal | Off | On / Off | Staying over the overdose line of a deadly drug for the minutes below kills the character |
+| Game minutes over the overdose line before death | 30 | 5 to 240 | How long you get. The screen goes black over the last quarter |
+| Warn the player during a fatal overdose | On | On / Off | The spoken line and red halo one dose before a deadly line, at the first minute, halfway and when it goes dark |
+| Benzo overdoses can kill (Xanax, Valium) | On | On / Off | Whether benzos count toward the clock |
+| Cocaine overdoses can kill (cocaine, crack) | On | On / Off | Same for cocaine |
+| Meth overdoses can kill (meth, speed, Ritalin) | On | On / Off | Same for meth |
+| MDMA overdoses can kill | On | On / Off | Same for MDMA. LSD and mushrooms have no overdose in N&amp;C |
+| Opioid overdoses can kill (fentanyl, heroin, oxycodone) | On | On / Off | Same for opioids |
+| Steroid overdoses can kill | On | On / Off | Same for steroids. N&amp;C shows no overdose moodle for them, the warnings still come |
+| Narcan restarts the overdose clock | Off | On / Off | On, Narcan clearing an opioid overdose always starts the clock over, even with another drug still over its line |
 
 ## Mod options
 
@@ -167,9 +186,10 @@ Hangover and the overdose tunnel don't have a switch of their own. Only the mast
 ## Multiplayer
 
 - Server and players all need the mod.
-- On each player's end - every visual, the Mod Options, and the note of which psychedelic you took. Everyone picks their own intensity, coverage and switches.
-- On the server (or in single player) - the fatal overdose clock and the drunk floor. Players' games never write stats in multiplayer, the server does.
-- The visuals read your own copy of N&amp;C's counters, which N&amp;C syncs itself. Once a game hour the server logs its own view of the counters for anyone with something in their system, so drift can be compared in the logs.
+- On each player's end - every visual, the Mod Options, and the spoken overdose warnings. Everyone picks their own intensity, coverage and switches.
+- On the server (or in single player) - the fatal overdose clock, when to warn, the drunk floor, and the note of which psychedelic you took. Players' games never write stats in multiplayer, the server does.
+- The server tells your game which psychedelic you took (when you take it, and again when you join or respawn) and the overdose count (every game minute over the line, and when it stops).
+- The visuals read your own copy of N&amp;C's counters, which N&amp;C syncs itself. Once a game hour the server logs its own view of the counters for anyone with something in their system, so drift can be compared in the logs. The fatal tunnel doesn't care about drift - it follows the server's clock.
 - With fatal overdose on, the server logs when it's armed, the overdose clock (first minute, then every 5 minutes), resets and deaths. Admins, that's your paper trail.
 - Sandbox options are the server's call.
 - Split screen - only player 1 gets the effects.
@@ -179,20 +199,62 @@ Hangover and the overdose tunnel don't have a switch of their own. Only the mast
 - Requires [N&amp;C's Narcotics](https://steamcommunity.com/sharedfiles/filedetails/?id=3404956403). Loads after it. Doesn't override or replace any of its files.
 - Loads after Moodle Framework if you have it, but doesn't need it.
 - It reads N&amp;C's counters and addiction traits by name. If N&amp;C renames them, the affected effects stop showing and the log says so.
+- If an admin changes sandbox options while the server is running, N&amp;C's own overlays stay silenced, and turning N&amp;C's screen effects off or on applies to Bad Trip within a game minute.
 - It hooks the end of the normal take-pill and eat-food actions to note which psychedelic you took. The original action always runs, so other mods hooking the same thing are fine.
 - The world blur borrows the foraging effect and gives way to foraging and to any other mod using it.
-- The base game only changes if you turn on one of the two sandbox options (death on overdose, drunkenness).
+- The base game only changes if you turn on death on overdose or drunkenness in the sandbox options.
 - Other mods can switch individual Bad Trip layers off - narcotics, trip, weed, stimulants, bloodshot, opioids, benzos, hangover, overdose, steroids and withdrawal.
 - About three game hours into a session, the console log says whether N&amp;C's counters and addiction traits were found, and which effects can't show if not. If something's missing, send me that bit.
 
 ## Memory and size
 
-About 40 MB to download. Trip art loads the first time it's needed and stays in video memory until you quit - up to 192 MiB for LSD, 192 for mushrooms, 128 for MDMA, 16 for weed. Everything in one session is about 528 MiB. On an older graphics card, maybe pace yourself instead of taking every drug in Kentucky in one sitting.
+About 40 MB to download. Trip art loads the first time it's needed and stays in video memory until you quit - up to 192 MiB for LSD, 192 for mushrooms, 128 for MDMA, 16 for weed. Everything in one session is about 528 MiB. The game gives mods no safe way to hand that memory back before you quit, so on an older graphics card, maybe pace yourself instead of taking every drug in Kentucky in one sitting.
 
 ## Coming from 1.x
 
-The old version was 319 MB of sprite sheets the game couldn't animate, and it only covered psychedelics. 2.x is about 40 MB, actually moves, and covers every drug. A trip already running when you load a save shows the LSD look, and saves from before 2.0.13 have their stored drug names converted on their own.
+The old version was 319 MB of sprite sheets the game couldn't animate, and it only covered psychedelics. 2.x is about 40 MB, actually moves, and covers every drug. Saves from before 2.0.13 have their stored drug names converted on their own. On a server, a trip that was already running when you updated to 2.1.0 shows the LSD look until your next one (2.0.x never noted it there).
 
 ---
 
 That's everything. Stay safe out there... or don't, it's your character.
+
+---
+
+## Change notes
+
+### 2.1.1 - No more dying halfway
+
+Fatal overdoses had a few holes in them, and one of them was shaped like a car. I sat a test character behind the wheel with way too much heroin in him, and the server called him dead while his own game just, kept going. That's fixed, and so is the fact that most of the drugs were bluffing.
+
+- Overdosing in a vehicle on a server actually kills you now. Before, you turned into a ghost - dead to the server and everyone else, perfectly fine on your own screen until you relogged.
+- All six drugs are equally deadly now. Cocaine, benzos, meth and MDMA used to wear off just before the clock ran out, so you got every warning, most of the blackout, and then you were fine. Now a full overdose keeps the clock going 30 to 40 game minutes after the last dose, whatever you took. Opioids and steroids already worked like that, so nothing changes for those.
+- New - one dose before a deadly line your character tells you. "One more of these and I'm done..." It works for pills, sniffs, lines, pipes and needles, and it's part of the warnings option.
+- New - the death screen says what killed you. "You overdosed on heroin." Tasteful, right? The server log says it too.
+- Stopping won't save you at the default 30 minutes. If you want it to, set Game minutes over the overdose line before death above 40, and only the ones who keep dosing die.
+- Buckling your seat belt no longer saves you from a heroin overdose. Seat belts, favorites and the hotbar could all reset the clock on a server, so you could walk away from one by accident. The server keeps its own count now, and relogging doesn't shake it either.
+- Servers with 5-hour days or longer - overdoses kill there too now. Drugs wear off faster on long days, so nobody ever made it to 30 minutes.
+- Sleeping through an overdose counts properly. The clock could run at a third of the speed while everybody slept.
+- God mode characters don't overdose to death anymore.
+- Turning Bad Trip's master switch off mid-heroin no longer leaves the world blurry until you quit.
+- If an admin edits sandbox options while the server is running, N&amp;C's own overlays don't come back on top of mine.
+- An old overdose count can't sneak back in when an admin switches fatal overdoses on later.
+
+Server owners - no new options, nothing to change. The server log says which version is running when it starts, and it speaks up if an update breaks the bit that tells LSD, mushrooms and MDMA apart. The server and the players need to update together.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
+
+### 2.1.0 - The server finally tells you you're dying
+
+On a server, the clock that kills you and the clock that draws your tunnel were two different clocks. Reconnect halfway through an overdose and the server could drop you with barely a flicker of warning. Not anymore, and a couple of other things that only broke in multiplayer got sorted while I was in there.
+
+- Fatal overdose on servers - the server now sends your game its overdose count every game minute, and the tunnel and the blackout follow that one. It's black before you die, not after. Reconnecting mid-overdose picks up from the server's count instead of starting from zero.
+- New - your character says it out loud, with a red halo, at the first minute over the line, halfway, and when it starts going dark. Works even with every screen effect off. Sandbox option, on by default.
+- New - one sandbox switch per drug for which overdoses can kill (benzos, cocaine, meth, MDMA, opioids, steroids). All on by default, same as before.
+- New - Narcan restarts the overdose clock (sandbox, off by default). On, Narcan gives a mixed overdose the full time again. Off is how it's always worked.
+- On a server, mushrooms and MDMA showed the LSD look every damn time. The server now remembers what you took and tells your game, and it sticks through a reconnect.
+- Psychedelics also make the character drunk now kicks in when N&amp;C's own effects do, about half an hour after the dose, instead of the second it went down.
+- The Force an effect list in the Debug section can be translated now.
+
+Server owners - the new options show up on the Bad Trip sandbox page with their defaults. Nothing to change unless you want to.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
