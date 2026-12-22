@@ -25,5 +25,6 @@ Steam only gives a Workshop page 8,000 characters, and some of these mods have w
 | Father Maow's RV Interior x Real USA Patch | 1.4.0 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838717919) | [Page](guides/rv-interior-real-usa-patch.md) |
 | Father Maow's Cars Pass Through Animals | 1.0.3 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466819) | [Page](guides/cars-pass-through-animals.md) |
 | Father Maow's Equip Loop Fix | 1.1.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847962417) | [Page](guides/equip-loop-fix.md) |
+| Father Maow's Horde Performance | 1.0.0 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857534942) | [Page](guides/horde-performance.md) |
 
 Everything here is Build 42. The mods themselves are on the Steam Workshop; this repo only holds the pages.
