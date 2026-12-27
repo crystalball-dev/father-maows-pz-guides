@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3835794544) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.2.1, for Build 42
+**On the Workshop right now:** 1.2.2, for Build 42
 
 ---
 
@@ -93,7 +93,7 @@ If the game is paused, or hitches badly (a piece arriving more than half a secon
 - Sound carries up to 40 tiles. Radios more than 60 tiles away are ignored entirely.
 - 3D positional audio is on by default - the music comes from where the radio is.
 - A radio you're holding, or the radio of the car you're sitting in, plays as plain stereo right on you. So does a US Army Manpack Radio on your back. It's the only radio in the game you can wear there, and it's rare as fuck.
-- Radios in bags, in pockets and on your belt stay quiet, even if you left them switched on. Same rule as the game's own broadcasts. So if your radio went silent, take it out and hold it. The first time that happens in a session, "A radio only plays while you hold it" floats up over your character. One more thing the game does by itself - put a radio away while its window is still open and it gets switched off too. Close the window first and it stays on, quietly, waiting for you. With a radio in each hand only one of them plays, the one you took out last. The one you're using eats battery like any other, about 3 to 6 in-game days of playing on a full one depending on the radio.
+- Radios in bags and pockets stay quiet, even if you left them switched on. Same rule as the game's own broadcasts. So if your radio went silent, take it out and hold it, or clip it to your belt. Since 42.23 the game plays a switched-on radio on your belt or webbing like one in your hand, and so does this mod. The first time a radio goes quiet in a session, "A radio only plays in your hands or on your belt" floats up over your character. One more thing the game does by itself - put a radio away while its window is still open and it gets switched off too. Close the window first and it stays on, quietly, waiting for you. Only one radio plays at a time. A walkie you switch on at your belt, or hold in the other hand, doesn't cut off the music - unless it's tuned to a station too, then the one you got out last wins. The one you're using eats battery like any other, about 3 to 6 in-game days of playing on a full one depending on the radio.
 - On a server, the radio you're using plays for everybody around you too, from wherever you're standing, and it follows you as you walk. If you're sitting in a car, people outside hear it muffled like a car radio.
 - Headphones or earbuds plugged into a radio you're carrying keep it private. Nobody else hears it, and neither do the zombies. Finally, a supply run with taste.
 - A car radio heard from outside plays at 35% volume with every window closed and intact, 70% if any window is open or broken.
@@ -239,6 +239,19 @@ That's the lot. Turn it up.
 ---
 
 ## Change notes
+
+### 1.2.2 - The walkie on your belt stops stealing the show
+
+You've got Zeppelin going in your hand, you click on the walkie at your hip to check on your buddy, and the music just... dies. Not a crackle, nothing. That one's on the game's 42.23 update and on me for not catching it.
+
+- **A walkie on your belt doesn't cut off the music anymore.** Since 42.23 the game treats a switched-on radio on your belt or webbing as the one you're using, even with another radio in your hand. If that walkie isn't on one of my stations, the radio in your hand keeps playing now. Same goes for a walkie in your other hand.
+- **Radios on your belt play.** The game runs them like a radio in your hand now, battery and all, so a belt radio tuned to a station plays too. I used to say belts stay quiet. Not anymore - bags and pockets still do. The line over your head says so too, "A radio only plays in your hands or on your belt".
+- **Lifestyle group dances face the music again.** Lifestyle's latest update lines up a group dance facing where the music comes from, and it was reading the spot of the last Lifestyle jukebox you used. Now it gets the right spot. Your own radio has no spot, so you face wherever you were facing.
+- Two option names with a % in them made 42.23 write a warning to your log. Fixed.
+
+The server and every player need 1.2.2, or joining fails the mod check. Restart the server after the update. Nothing to set.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.2.1 - Batteries, headphones, and louder for the dead
 

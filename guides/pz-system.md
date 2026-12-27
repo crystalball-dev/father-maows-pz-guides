@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3847959769) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 0.1.7, for Build 42
+**On the Workshop right now:** 0.2.1, for Build 42
 
 ---
 
@@ -12,7 +12,28 @@ It runs on my server with four active players, and it gets hotfixed whenever the
 
 ---
 
-## What's new in 0.1.7
+## What's new in 0.2.1
+
+- **Your bags are in the terminal.** A column of icons on the right, the same ones your inventory window has - main inventory, every bag you wear or hold, key rings, and All. Pick one, and Store takes out of it and Fetch puts into it.
+- **Two of the same bag in storage don't confuse Fetch all anymore.** It used to empty one and ignore the other.
+
+## What was new in 0.2.0
+
+- **Fetch and Store don't quit on you anymore.** Quick clicks or a step sideways could throw out everything you had queued until you reopened the window. Now you can click as fast as you like and walk around while it works.
+- **Store all stores the stack you picked**, not your whole inventory. Store everything is its own button, and it asks first.
+- **Double-click moves 1, Shift+click the whole stack**, on both sides.
+- **Drop boxes** - a crate that puts away whatever you dump in it.
+- **Pick one container** to look at, fetch from or store into, and see how full it is.
+- **Pack crates** empties your emptiest crates into the others, and Store fills crates up instead of spreading things around.
+
+## What was new in 0.1.8
+
+- **Dispatch really uses fuel with LG Extended Electricity.** LG lights buildings from generators way across the yard, and the mod used to find none of them, so every trip was free. Now the generator lighting the controller pays, 0.1% of a tank per trip.
+- **Every craft in a batch pays the same as the first** - tube jam roll, dispatch fuel and the carry limit. If you can't carry the next craft's ingredients, you're told, and nothing is used up or lost.
+- **Ledgers say "Workshop"** for a workshop with no name of its own, instead of a raw code. Old books too.
+- **A crate that fills up during Store says so.**
+
+## What was new in 0.1.7
 
 - **You can actually craft the tubes and kits on a server.** The bar filled, the sparks flew, and nothing came out, because the server never learned the recipes. Works now, right from login, Easy Mode and the magazine included.
 - **Every trip runs on a server, not just the first.** Store all, Tidy up, Fetch from three different crates, a craft waiting for its ingredients - they all used to quit after one trip.
@@ -30,21 +51,9 @@ It runs on my server with four active players, and it gets hotfixed whenever the
 - **Nothing gets lost in the tubes.** If an item can't go where it was sent, it stays where it was.
 - **A build the game refuses** doesn't drag the planks over to you anymore.
 
-## What was new in 0.1.6
-
-- **Building next to a workshop works.** The Build menu sees the network's stuff like crafting does, but a build within reach of a workshop used to play the whole hammering animation and then build absolutely nothing. Now the materials come over first and the wall goes up.
-- **Your kits come back.** Pick up, take apart or sledgehammer workshop furniture and the workshop comes down first - every kit lands in your inventory (on the floor at your feet if you're full). Before, they just... vanished into the void with the table.
-- **Fetch knows how much you can carry.** No more Fetch all on the bricks turning you into a turtle. You get what fits and a note about the rest.
-- **Keep stocked keeps stuff stocked.** The server tops every powered terminal's rules up on its own, every 30 in-game minutes by default.
-- **Bags in storage count.** That duffel bag of nails in the crate is part of the network now - crafting, the terminal and the ledger see inside it. Tidy up and Keep stocked leave your bags alone.
-- **The ledger tells you when it's full** instead of quietly saying "Ledger updated", and how big it can get is a sandbox option now.
-- **Big bases hold together.** Tube lines keep working through parts of the map the server hasn't loaded, and a Dispatch Controller in an unloaded chunk keeps linking if it had power when last seen.
-- **Single player gets tubes and dispatch outside buildings** - 30 tiles around the workshop.
-- **The server checks the terminal and its power** on every terminal trip, and taking a workshop down clears its jam and Keep stocked rules.
-- **Seven new sandbox options** - automatic restock, compressor speed, items per trip, rules per terminal, ledger size, the single player area, and how many tubes come out at once.
-
 ### Earlier updates
 
+- **0.1.6** - building next to a workshop, kits come back, Fetch knows what you can carry, Keep stocked runs on its own, bags in storage count, big bases hold together through unloaded parts of the map, and single player gets tubes and dispatch outside buildings.
 - **0.1.5** - Tidy up, container labels, Keep stocked, the Crafting button, Fetch the list, sending stuff to another workshop, the Tube Compressor, tube runs with bends, Trace this line, tube jams and dispatch fuel use.
 - **0.1.4** - the ledger keeps several workshops, Walk there, distance hints, a live check, By item, the gather list, Look up in ledger, and the Workshops for Pussies magazine.
 - **0.1.3** - the ledger and terminal search like Father Maow's Inventory Overhaul.
@@ -93,7 +102,7 @@ If a container can be reached through more than one link, the cheapest one is us
 
 Anything coming to you stops at what you can carry - the same limit vanilla uses when you drag stuff into your inventory. The server checks it again item by item, and you get "You can't carry N of them" for the rest.
 
-Only the first craft of a batch gets timed trips. For the later crafts, recipes that can be done from the floor and builds from the Build menu, the ingredients come over right before with no trip time, still making the noise at the far end. Tools brought over that way stay in your inventory.
+Only the first craft of a batch gets timed trips. For the later crafts, recipes that can be done from the floor and builds from the Build menu, the ingredients come over right before with no trip time, still making the noise at the far end, rolling for a tube jam and burning dispatch fuel like a trip. For crafts, only what you can carry comes over - you're told about the rest, and that craft makes nothing and uses nothing up. Tools brought over that way stay in your inventory.
 
 ### Keeping a container out
 
@@ -337,19 +346,35 @@ Tubes and risers have no world art. Instead the floor lights up while you carry 
 
 Fit a Warehouse Terminal Kit to a workshop. With power at that workshop, **Workshop &gt; Use warehouse terminal** opens a live window. Every move it makes is a real trip with its time and noise, up to 40 items a trip (sandbox option), and the server checks there's a powered terminal before every one of them.
 
-- Left list, "In storage" - everything the network reaches, grouped by item type with counts. Right list, "On you (not worn, held or favorited)". Same search, category bar, sort and favorites star as the ledger. Refreshes every second.
+- Left list, "In storage" - everything the network reaches, grouped by item type with counts. Right list, what you're carrying (not what you wear, hold or starred). Same search, category bar, sort and favorites star as the ledger. Changes show up within about a second, and rows say how many are "on the way".
+- **Quick clicks** - double-click a row to move 1, Shift+click it to move the whole stack, on either side.
+- **Space** - used and total space with the percentage left ("212.4 / 600, 64% left") and a bar, and what you're carrying on your side.
+- **One container** - the picker above the storage list shows all of storage or a single container, each with its percentage left. Pick one and the list shows only what's in it, Fetch takes from it, and Store puts into it whatever its label says. It lights up for a moment so you know which crate you're looking at.
+- **Your bags** - the column of icons on the right has the same buttons as your inventory window - main inventory (that's the one you see first), every bag you wear or hold, and your key rings - and All at the end. Pick one and the list shows what's in it, Store takes from it, and Fetch and Fetch the list put things into it, as much as fits in the bag and as much as you can carry. All is your main inventory and your bags together, without the key rings, and with All picked Fetch puts things in your main inventory. A bag that's just lying in your inventory counts as an item, wear it or hold it to get a button.
 - Status line - "N workshops linked, M containers. Tubes on/off, dispatch on/off." If it's offline it tells you why - you're not at a workshop, there's no terminal fitted, or there's no power.
-- **Fetch** - type an amount (default 1) and press Fetch, or Fetch all. Double-clicking a row fetches the typed amount. Items come from the cheapest (fastest) containers first, and only as much as you can carry.
+- **Fetch** - type an amount (default 1) and press Fetch, or Fetch all for every one of the selected item. Items come from the cheapest (fastest) containers first, and only as much as you can carry.
 - **Walk there** - walks you to the nearest container holding the selected item and opens it. Works with the power off too.
-- **Store / Store all** - sends items from your main inventory, in this order - a container whose Keep stocked rule is short of it (up to the rule's amount), then a container labelled for the item's category that already holds it, any container labelled for its category, an unlabelled one that already holds it (a fridge counts, so milk goes back in the cold), then the cheapest plain storage with room. Store skips worn, held, favorited and hotbar items, and doesn't take anything out of your bags. "Some items had nowhere to go" when nothing has room.
+- **Store / Store all** - puts away the typed amount, or all, of the item you selected on your side. **Store everything** puts away the whole list and asks first, and with All picked it tells you how many of those come out of your bags. Things go, in this order - a container whose Keep stocked rule is short of it (up to the rule's amount), then a container labelled for the item's category that already holds it, any container labelled for its category, an unlabelled one that already holds it (a fridge counts, so milk goes back in the cold), then the cheapest plain storage with room. When two are equally good, the fullest one that still has room gets it. Store skips worn, held, starred and hotbar items and your key rings, and only takes things out of a bag when you've picked that bag or All. "Some items had nowhere to go" when nothing has room.
 - **Labels** - Workshop &gt; Label on any container (while you're at a workshop) picks the item category it's for. A labelled container takes that category and nothing else.
 - **Tidy up** - every item type ends up in one place - the labelled container for its category that holds the most of it, otherwise whichever container already holds the most. Cheapest trip breaks ties, the next best takes the overflow, and nothing ever moves somewhere worse. What a Keep stocked rule keeps in a container stays there. You get a yes/no with the counts first ("Tidy up moves 134 items in 6 trips. Go?").
+- **Pack crates** - empties the containers with the least in them into the fuller ones, so your stuff takes up as few crates as it can. It only empties a container when everything in it fits somewhere else, stays within one workshop and one label, and asks first with the counts. Fridges, freezers, appliances, drop boxes, containers with a Keep stocked rule and starred items are left alone.
+- **Walking off** - you can move around while trips run, as long as you stay by the terminal's workshop. From further away the window stays open, and your next Fetch or Store walks you back first.
 - **Keep stocked...** - select an item in storage, pick an amount and a container in this workshop's own reach. Rules live on the terminal workshop, so everyone using it shares them (up to 40, sandbox option). **Restock** tops every rule back up from the rest of storage, cheapest first. **Rules (N)** lists them ("12/20", orange when short), **Remove rule** deletes one. The box in front of a rule pauses it - no restock, no Store, and Tidy up may empty the container - until you click it again.
 - **Restocking on its own** - it restocks once when the terminal comes on, and the server also tops every powered terminal's rules up every 30 in-game minutes while that area is loaded, nobody needed (sandbox option, 0 turns it off). That one uses the plain workshop reach and skips containers that are kept out, locked, or in someone else's claim. A shelf another terminal keeps stocked only gives what it has above that terminal's amount. Those trips make their noise and burn dispatch fuel like any other, so yes, your shelves restocking themselves at 3am can ring the dinner bell.
 - **Crafting** - opens the vanilla crafting window at this workshop. It already sees the whole network and fetches by trip.
 - **Fetch the list (N)** - everything ticked in your ledger's gather list, brought by trip instead of walking. Ticks the network can't reach from here are skipped with a count. If you can't carry it all, the ticks stay so you can grab the rest.
-- **To me / To ...** - where Fetch, Fetch all, Fetch the list, Store and Store all deliver. Pick another workshop and things go into containers in that workshop's own reach - a labelled one for the category, else one already holding the item, else the workshop furniture's own drawers, then the nearest with room.
+- **To me / To ...** - where Fetch, Fetch all, Fetch the list, Store and Store all deliver. With a bag picked it says "To me" and the bag's name. Pick another workshop and things go into containers in that workshop's own reach - a labelled one for the category, else one already holding the item, else the workshop furniture's own drawers, then the nearest with room.
 - Fridges, freezers and appliances (stoves, microwaves, toasters, coffee makers, barbecues, fireplaces, wood stoves, washers, dryers) are never emptied or tidied into. Starred items are never moved by Tidy up or Keep stocked. Bags in storage are never emptied or filled by Store, Tidy up or Keep stocked. Nobody wants their shotgun shells in the microwave.
+
+### Drop boxes
+
+You come home with a duffel bag's worth of crap and zero desire to sort it. So don't. Right-click a container near the terminal &gt; **Workshop &gt; Use as drop box**, and from then on it's a chest you never have to empty.
+
+- Put things in with the normal inventory window. A moment after you stop, they're on their way to wherever Store would put them, one trip at a time, with the usual noise and dispatch fuel.
+- It needs a powered terminal whose workshop reaches the box. Nobody has to stand there or have the window open. With the power out, everything waits in the box.
+- Starred items stay in the box. So does what a Keep stocked rule keeps there, and anything there's no room for. You're told if you're close by.
+- Store, Tidy up and Pack crates never put anything into a drop box. The terminal still shows what's in it.
+- You can have as many as you like, and turning the furniture keeps the mark. **Stop using as drop box** makes it an ordinary container again.
 
 ---
 
@@ -358,7 +383,7 @@ Fit a Warehouse Terminal Kit to a workshop. With power at that workshop, **Works
 - Fit a Dispatch Controller Kit to any workshop. While it's powered, every workshop in the same claim or building links without tubes.
 - Travel cost - 1 per tile of straight-line distance, plus 12 per floor.
 - Dispatch noise - 6-tile radius around the far workshop (sandbox option, 0 turns it off).
-- **Fuel use - on by default.** On a generator, every dispatch trip takes 0.1% of a full tank from the generator powering the controller (the fullest one if several do), so a full tank covers about 1000 trips. Grid power costs nothing. Sandbox option, 0 turns it off. Keep an eye on that gas can.
+- **Fuel use - on by default.** On a generator, every dispatch trip takes 0.1% of a full tank from the generator powering the controller (the fullest one if several do), so a full tank covers about 1000 trips. With LG Extended Electricity that's the generator whose circle the controller stands in, or the one its building is wired up to. A controller lit only through a cord from another building runs free. Grid power costs nothing, and so does a region Nuclear Winter has switched back on. Sandbox option, 0 turns it off. Keep an eye on that gas can.
 - If the controller loses power, linking falls back to tubes, or to local reach only if there are none.
 - A controller in a part of the map the server hasn't loaded still links, if it had power the last time it was seen. It burns no fuel while it's out of sight.
 
@@ -466,9 +491,11 @@ Built for dedicated servers. The server runs it and every client needs it too. A
 - Tubes, risers and fitted kits have no world art, only floor highlights. Kits disappear into the workshop furniture.
 - A run has at most 10 bends and 60 tiles in all by default. Longer lines need several runs.
 - Tube tracing stops after 4000 squares per network. If you hit that, I'd honestly love to see the base.
-- Tidy up and Keep stocked plan with the room containers have right now. Room freed by items leaving isn't counted, so a very full base may need a second Tidy up. Big plans are a lot of trips, and walking off cancels the rest.
+- Tidy up and Keep stocked plan with the room containers have right now. Room freed by items leaving isn't counted, so a very full base may need a second Tidy up. Big plans are a lot of trips, and leaving the terminal's workshop cancels the rest.
 - Keep stocked rules only target containers in the terminal workshop's own reach.
-- Terminal Store only takes from your main inventory, not bags, and skips worn, held, favorited and hotbar items.
+- Terminal Store skips worn, held, starred and hotbar items. Keys only leave a key ring when you pick that key ring.
+- Pack crates goes by weight and stays within one workshop and label, so it packs well, not perfectly.
+- Drop boxes only work while that part of the map is loaded.
 - Items on the floor and vehicle trunks aren't part of the network.
 - Kits on workshop furniture wrecked by zombies or fire are gone.
 - Turning a 2-tile desk can move its corner, and the ledger knows a workshop by that corner, so its old pages hang around until you tear them out.
@@ -491,6 +518,51 @@ That's everything. Go build the mf, try not to get eaten while the compressor's 
 ---
 
 ## Change notes
+
+### 0.2.1 - The terminal looks in your backpack
+
+You make it home. Your back hurts, your boots are wet, and you're carrying enough guns to invade Tennessee. You walk up to the terminal, open it, and it tells you that you own nothing. Not a thing. Because it's all in the backpack, and the terminal has apparently never heard of backpacks. Well, now it has.
+
+- **Your bags are in the terminal.** There's a column of icons on the right, the same ones your inventory window has - main inventory, every bag you wear or hold, your key rings, and All at the end. Click one to see what's in it.
+- **Store and Fetch work with the bag you picked.** Store takes things out of it, Fetch puts things into it, and it shows how full it is. If something doesn't fit, or it's more than you can carry, you're told how many stayed behind.
+- **All is all of it at once,** main inventory and bags together. Store everything still asks first, and it tells you how many of those things come out of your bags. Your keys stay on the ring unless you pick the ring yourself, and starred stuff doesn't go anywhere.
+- **Your main inventory is what you see first.** When there's nothing loose in it, it tells you to check your bags instead of showing you a big sad empty box.
+- **Two of the same bag in storage don't confuse it anymore.** Fetch all used to empty one duffel bag and completely ignore its twin.
+
+Heads up for server owners - the server and every player need 0.2.1, or joining fails the mod check. Restart the server after the update. No sandbox changes needed.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
+
+### 0.2.0 - The terminal stops ghosting you
+
+You click Fetch. Nails. You click it again, because you need more nails, you always need more nails. Nothing. You click the axe. Nothing. You close the window, open it again, and now it works, like it was never mad at you in the first place. Yeah, that's dead. And since I had the whole terminal in pieces on the table anyway, it got a lot nicer to use.
+
+- **Fetch and Store don't quit on you anymore.** Clicking twice quickly sent a second trip after the same items, and when they were already gone the game threw out everything you'd queued behind it. Taking a step sideways could do it too. Now the terminal knows what's on its way, you can click as fast as you like and walk around while it works, and if something can't go, you're told why. Wander off too far and your next click walks you back first.
+- **Store all stores the stack you picked.** Not your entire pockets. If you do want to dump everything, that's its own button now, Store everything, and it asks first. Clothes, whatever you're holding, your belt, starred stuff and your keys stay on you.
+- **Quick clicks.** Double-click a row to move 1, Shift+click to move the whole stack. Works on both sides, and the row shows how many are on the way.
+- **Drop boxes.** Right-click a crate near your terminal &gt; Workshop &gt; Use as drop box. Now it's a chest that sorts itself. Come home, dump your loot in like any other container, walk away, and a moment later it's all on its way to the right shelves. Nobody has to stand at the terminal, it just needs power. Starred items stay in the box, and so does anything there's no room for.
+- **Pick the container.** Above the storage list you can choose one container. You see what's in it, Fetch takes from it, and Store puts into it.
+- **See how full you are.** Used and total space with the percentage left, for all of storage and for every container on its own, plus how much you're carrying.
+- **Pack crates.** One button empties your emptiest crates into the others, so eleven half-full crates turn into six full ones. It tells you what it's going to move and asks first. Labels, fridges, Keep stocked containers and starred items are left alone.
+- **Store fills crates up.** When two crates are equally good for something, the fuller one gets it, as long as it fits.
+- **A faster window.** It only looks at what changed instead of counting your whole base every second.
+
+Heads up for server owners - the server and every player need 0.2.0, or joining fails the mod check. Restart the server after the update. No sandbox changes needed, and everything you've set up stays the way it is.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
+
+### 0.1.8 - Dispatch pays for its gas now
+
+The Dispatch Controller was supposed to sip a little fuel on every trip. On a server running LG Extended Electricity, it sipped exactly nothing. LG lights a building from a generator way across the yard, and the mod only looked right next to the controller, found no generator, and waved every trip through for free. Free shipping, forever. Not anymore. Plus three small ones from going through the whole mod again.
+
+- **Heads up - dispatch really uses fuel now on servers with LG Extended Electricity.** Every dispatch trip takes 0.1% of a full tank from the generator lighting the controller, the same as it always said it would. That's the generator whose circle the controller stands in, or the one the building is wired up to (the fullest one if several do). Grid power still costs nothing, and so does a region Nuclear Winter has switched back on. If your base has been running dispatch off a generator, keep an eye on that tank.
+- **Every craft in a batch pays the same as the first.** Queue 20 crafts and the later ones used to skip the tube jam roll, the dispatch fuel and the carry limit. Now they don't. If you can't carry the ingredients for the next one, you're told, that craft makes nothing and uses nothing up, and the ingredients stay right where they were.
+- **Ledgers say "Workshop" instead of UI\_ZME\_Menu.** A workshop on a counter with no name of its own got written into the book as a raw code on a server. Books that already have it show the proper word too.
+- **A crate that fills up during Store says so.** If somebody else filled the crate first, whatever didn't fit stays with you, and now you know why.
+
+Heads up for server owners - the server and every player need 0.1.8, or joining fails the mod check. Restart the server after the update. No sandbox changes needed. Dispatch fuel use is still the sandbox option "Dispatch fuel use per trip", 0 turns it off.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 0.1.7 - The server finally learned to read
 

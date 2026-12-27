@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466632) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.2.6, for Build 42
+**On the Workshop right now:** 1.2.7, for Build 42
 
 ---
 
@@ -103,6 +103,18 @@ ZAMAZON TRADING [B42] and its delivery drone by PorrisV99. Overhaul by ojinyx. T
 ---
 
 ## Change notes
+
+### 1.2.7 - Honest buttons
+
+Two fixes to the delivery buttons in the "Are you sure?" window.
+
+- The fee on each button is now the fee you actually pay. With a coupon it used to show the fee on the full price. You only ever got charged the smaller one, so nobody lost money - the button was just lying to you.
+- A delivery option only lights up when you can really pay for the whole thing - the item, Zamazon's own delivery fee, the danger surcharge when there's a horde around, the coupon, and the option's fee. Before, it could light up, you'd hit Yes, the danger surcharge would eat the money and the drone came standard anyway, loud as hell, with the zombies right there. Or it stayed greyed out when your coupon meant you could afford it fine.
+- The delivery buttons always show up now. With a coupon and a danger surcharge (or a delivery fee, or the silent delivery line) Zamazon's window got so tall on smaller screens that there was no room for them, and Yes just quietly used your default. Now they move beside the window when they don't fit under it, and they grow with bigger font sizes instead of cutting the text off.
+
+Nothing new to set. Everybody updates, then restart the server.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.2.6 - Good fences
 

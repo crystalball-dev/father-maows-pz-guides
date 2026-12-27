@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3624765239) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 2.1.1, for Build 42
+**On the Workshop right now:** 2.1.2, for Build 42
 
 ---
 
@@ -105,7 +105,7 @@ N&amp;C's overdose lines are its own amount counters, out of 1440 -
 
 **Overdose** - past the line, tunnel vision closes in over about 12 game minutes, with flooded bloodshot eyes and a racing pulse.
 
-**Narcan** - clearing an opioid overdose snaps the tunnel open in about a second of real time, with one cold flash (never a flicker) and a hard heartbeat at the edges. Narcan only clears opioids.
+**Narcan** - clearing an opioid overdose snaps the tunnel open in about a second of real time, with one cold flash (never a flicker) and a hard heartbeat at the edges. With Reduced motion on there's no flash and no jolt - the tunnel just fades out at its own pace. Narcan only clears opioids.
 
 **Fatal overdose** (sandbox, off by default) - N&amp;C never kills you on an overdose. With this on, staying over the line for the set number of game minutes (default 30, anywhere from 5 to 240) kills the character. The tunnel closes over the whole allowed time, narrowing to a pinhole on your character, and the screen goes black over the last quarter, fully black about a game minute before the end. (so, at the default 30, it starts going dark around minute 22.)
 
@@ -221,6 +221,19 @@ That's everything. Stay safe out there... or don't, it's your character.
 ---
 
 ## Change notes
+
+### 2.1.2 - Easy on the eyes, like the page says
+
+The Workshop page promises flicker at 3 Hz or less, and that Reduced motion leaves slow fades only. Turns out the heartbeat didn't read that part. Play for an hour, start overdosing, and for most of a minute the red pulse on your veins and the screen was flickering 8 to 16 times a second instead of beating. That's not a trip effect, that's a strobe, and it's fixed.
+
+- The heartbeat beats now, at most 3 times a second, however long you've been playing and however much is in your system. It used to race whenever your pulse sped up or slowed down.
+- The heart rate tops out at 3 beats a second. Meth, steroids, an overdose and Narcan all at once used to push it past 4.
+- The shimmer on MDMA, meth and cocaine picks a new level 3 times a second instead of 6.
+- Reduced motion now covers Narcan too. No flash, no jolt - the tunnel just fades out on its own.
+- The trip loops don't jump around anymore when you switch drugs mid-trip, and the breathing doesn't either.
+- About one in four trip loops is meant to play backwards. Those never showed up at all - the screen just went quiet for half a minute. Now they play.
+
+Nothing to change on the server. If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 2.1.1 - No more dying halfway
 

@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466819) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.0.3, for Build 42
+**On the Workshop right now:** 1.0.4, for Build 42
 
 ---
 
@@ -84,6 +84,15 @@ Made by ojinyx. Built on [ZombieBuddy](https://steamcommunity.com/sharedfiles/fi
 ---
 
 ## Change notes
+
+### 1.0.4 - One percent sign too many
+
+Since Build 42.23 the note you get when this mod's Java isn't running was slightly broken. The reason in brackets came out with a stray "$s" stuck to the end, and the game dropped a warning in its log every time it showed the note. All because of a percent sign in the folder name it tells you about. One character. That's the whole bug.
+
+- The note reads right again, reason and folder name included.
+- That's the only change. The Java is the exact same file with the same hash, so nobody approves anything again. Update and restart the server.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.0.3 - Roll call, take two
 

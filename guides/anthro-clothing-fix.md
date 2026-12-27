@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3837727926) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.2.1, for Build 42
+**On the Workshop right now:** 1.2.2, for Build 42
 
 ---
 
@@ -35,6 +35,7 @@ What that looks like in practice -
 - **Sleeved tops** (anything that hides an arm) - also hide the chest and shoulder band.
 - **Shorts** - fur on the upper thigh counts as part of the crotch, so shorts hide it (and trousers still do).
 - **Knee skirts and knee dresses** - hips, crotch and the thigh band. Long skirts, long dresses and long johns hide every leg zone.
+- **Ghillie top, mini skirt, cuirasses, boxing gloves** (new in 1.2.2) - the game's own clothes with a 3D model that hide nothing themselves, so the fur poked through. They're measured like everything else now. The ghillie top hides the whole torso and both arms, the mini skirt the hips, every cuirass the chest (bone, coat of plates and magazine the belly too), and the boxing gloves your paws.
 - **Long shorts, hockey pants, ponchos, robes, the wedding dress** (new in 1.2.0) - these have their own 3D model but only hide the hips, so the fur thighs used to poke out through their legs. Now the thigh band under them is hidden too, whenever the garment actually covers it (modded ones like Authentic Z ponchos and trench coats count). A thin strip just above the knee can still peek out under long shorts.
 - **Sweaters, hoodies and jackets with no trousers** - no more see-through gaps at the hips under the hem when you move.
 - **Cuffed trousers with shoes** - the gap between cuff and shoe shows fur, not a white human ankle. Cursed ankle, gone.
@@ -54,6 +55,7 @@ You will never see a helper. They weigh nothing, give no insulation, wind, water
 - **Spongie's Clothing** and **Spongie's Open Jackets** - painted items only. Spongie's modelled items are unchanged.
 - Modded garments are measured separately for male and female wearers, because the two can differ. (Tomb's female leather jacket sleeves stop about 3 cm short of the wrist, for example, so the female version leaves the arm fur alone.)
 - **Authentic Z**, **Tarkov Drip Collection**, **Medieval Makeshiftery** and **Anthro Accessories** (new in 1.2.0) - painted items (T-shirts, shoes, gloves, leggings and the rest) and modelled stuff that declares no masks (armour, vests, breastplates, ghillie tops), measured the same way. A handful of modded files the tools can't read (some Authentic Z bags, a radio vest, the Anthro Accessories bulletproof vests) are just left alone.
+- **Tarkov Drip Collection's December gear** (new in 1.2.2) - the clothes Tarkov added on December 13th and 19th are measured too. The Forest, Bracken and Snow jackets are ghillie jackets underneath and get the full set, and the reworked female Kirasa now hides the chest for women as well.
 - **Zamazon's vests**, blue and orange (new in 1.2.1) - they cover exactly what the game's own waistcoats cover, so they get the same treatment. The belly shows clean, and the chest fur can still patch through if you wear one with nothing under it.
 - Sleeved tops from mods it doesn't know are spotted by where they take blood (both upper arms) and get the chest and shoulder helpers. You can turn that guess off (see Sandbox options).
 - Entries for clothing mods you don't run do nothing. No files from any of these mods are shipped or changed.
@@ -100,7 +102,7 @@ Masks can do a lot. They cannot do everything.
 - Server and every player need it, because each player's game draws every other character with its own copy.
 - Add the patch to Mods= and WorkshopItems= next to Anthro Survivors, plus the MauzyMice add-on and the MauzyMice patch if your server runs MauzyMice.
 - The server puts the helpers on and takes them off (checked for each player about every 15 ticks) and sends them to everyone, so you all look the same to each other.
-- Server and players must run the same version. 1.2.1 changed the helper scripts, so update the server and players together. The MauzyMice add-on has a tiny script of its own since 1.2.0, so keep it in Mods= next to the main patch like before.
+- Server and players must run the same version. 1.2.2 changed the helper data, so update the server and players together. The MauzyMice add-on has a tiny script of its own since 1.2.0, so keep it in Mods= next to the main patch like before.
 - Anthro Survivors turns off species choice in character creation in Build 42 multiplayer. You pick your species in the window that opens after you spawn.
 
 ## Saves
@@ -124,6 +126,19 @@ Anthro Survivors by Wolf and Jackal. MauzyMice by MAUZYMICE. Clothing patch by o
 ---
 
 ## Change notes
+
+### 1.2.2 - Ghillie suits and Tarkov's new gear
+
+Two holes in the coverage, plugged.
+
+- A handful of the game's own clothes have a 3D model but hide nothing under them, so your fur poked straight through - the ghillie top, the mini skirt, the seven cuirasses (bone, coat of plates, magazine, metal, scrap metal, tire, wood) and the boxing gloves. They get helpers now, measured the same way as everything else. The ghillie top hides the whole torso and both arms, same as Authentic Z's snow ghillie already did. The mini skirt hides the hips. The cuirasses hide the chest, and the bone, plate and magazine ones the belly too. The boxing gloves hide your paws.
+- Tarkov Drip Collection got new clothes on December 13th and 19th. They're measured now. The Forest, Bracken and Snow jackets are ghillie jackets underneath and get the full set, a few new vests and plate carriers hide the chest, and Tarkov's reworked female Kirasa now hides the chest for women too.
+
+Nothing else that already had helpers changed.
+
+Multiplayer - the helper data changed, so update the server and players together.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.2.1 - Vests and a roll call
 

@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3835793300) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.5.2, for Build 42
+**On the Workshop right now:** 1.5.3, for Build 42
 
 ---
 
@@ -15,7 +15,7 @@ Everything the grid does, every button, every key and every option, in one place
 1. Your inventory is on the left, the selected container on the right. Pick containers in the column on the far right, or roll the mouse wheel over it.
 1. Type in a search box (#food, or #food, #tool, or #food -rotten) or click a category to narrow down what's shown.
 1. Move stuff by dragging, with modifier-clicks, or with the action buttons, which act on everything currently shown.
-1. Star items with K (that protects them from drops and bulk moves), or pin whole item types to the Favorites tab from the right-click menu.
+1. Star items with K (that keeps them out of drops and bulk moves from your own bags), or pin whole item types to the Favorites tab from the right-click menu.
 1. Tweak the layout, edge, width, cell size and timing in Options &gt; Mods, and bind the optional keys in Options &gt; Key Bindings.
 1. Want the vanilla windows back? Untick Use grid inventory, or bind and press Toggle vanilla inventory. Instant, no restart, no hard feelings.
 
@@ -50,7 +50,7 @@ Icons, item names under them (on by default), stack counts, the vanilla tooltip 
 
 | Mark | Meaning |
 | --- | --- |
-| Star | Favorite (vanilla's star). Locked against drops and bulk moves. |
+| Star | Favorite (vanilla's star). Locked against drops and bulk moves out of your own bags. |
 | Small blue square | That item type is pinned to the Favorites tab |
 | Green / red bar | Condition |
 | Blue bar | Remaining uses, or fluid volume for Build 42 bottles, pots and buckets (shown when not full) |
@@ -144,8 +144,8 @@ These act on what's currently shown after your search, category and Favorites fi
 | Take shown (n) | Container | Moves the shown items into whichever bag is selected on your side |
 | Take all | Container | Vanilla Loot All |
 
-- Equipped, hotbar, key-ring, favorite and (when taking) unwanted items are skipped, exactly like vanilla Loot All and Transfer All.
-- Drop shown never drops equipped, hotbar or favorite items. Bulk unequip-and-drop was judged way too dangerous, and I stand by that.
+- Out of your own bags, equipped, hotbar, key-ring and starred items stay put, exactly like vanilla Transfer All. Out of anything else - a corpse, a bag on the ground, a crate - starred stuff comes along, exactly like vanilla Loot All, and Take shown skips the stuff you marked unwanted.
+- Drop shown never drops equipped, hotbar or favorite items. Bulk unequip-and-drop was judged way too dangerous, and I stand by that. Sitting in a car with the window shut? Nothing goes out, same as dragging it out.
 - Hovering vanilla's Take same type icon highlights the matching items in green too.
 - The numbers count what the container or bag on the other side accepts. They don't know how full it is though, so when it fills up the rest stays put, same as vanilla Loot All. A heavy thing (generator, corpse) only gets picked up when it's the one thing shown, same as vanilla Loot All, so that's the only time it's counted. Both numbers recount when you pick another container or bag on the other side, because some of them only take some stuff (your key ring is very picky).
 - With SaucedCarts, a cart is never picked up by Take shown or a double-click - you get SaucedCarts' own "can't fit this cart" notice, same as in the vanilla list, and its Push Cart option is how you grab it.
@@ -191,8 +191,8 @@ Options &gt; Key Bindings &gt; Father Maow's Inventory Overhaul. Rebinds apply w
 
 | Bind | Default | What it does |
 | --- | --- | --- |
-| Drop hovered item stack | Delete | Drops the stack under the mouse. Skips favorites, equipped and hotbar items. Only while the pointer is over an item in the open grid. |
-| Favorite / unfavorite hovered item | K | Vanilla star on the hovered stack, which protects it from drops and bulk moves. Only while hovering an item. |
+| Drop hovered item stack | Delete | Drops the stack under the mouse. Skips favorites, equipped and hotbar items, and nothing goes out of a car with the window shut. Only while the pointer is over an item in the open grid. |
+| Favorite / unfavorite hovered item | K | Vanilla star on the hovered stack, which keeps it out of drops and bulk moves from your own bags. Only while hovering an item. |
 | Focus search box | unbound | Puts the cursor in the search box (grid open) |
 | Next container | unbound | Selects the next container |
 | Previous container | unbound | Selects the previous container |
@@ -230,7 +230,7 @@ English, Russian, German, French, Spanish and Brazilian Portuguese, 100 strings 
 ## Multiplayer
 
 - Nothing to configure. The server remembers your pinned favorites and your bag order, and keeps the stuff on the ground honest.
-- Ghost items on the ground - the game sometimes takes the wrong item off your screen when somebody picks something up, and then nothing from that tile can be picked up until you relog. The grid catches that and puts it right while you stand there.
+- Ghost items on the ground - the game sometimes takes the wrong item off your screen when somebody picks something up, and then nothing from that tile can be picked up until you relog. The grid catches that. Your own pickup gets put right the moment the server confirms it. Somebody else's gets put right within a second or two while you're looking at the ground.
 - It still has to be in the server's mod list, and the server and every player need the exact same files, or the join fails on the game's file check.
 - Every move, drop and star goes through the same synced vanilla calls, so server validation, per-container item limits and safehouse rules apply exactly like vanilla.
 - Pinned types on Per character are saved with your survivor on the server, and so is the order of your bags. Global is a local list on that PC only.
@@ -268,6 +268,23 @@ That's the lot. Go loot something.
 ---
 
 ## Change notes
+
+### 1.5.3 - Ghost stories, part two
+
+Remember 1.5.2 swearing your pile gets fixed "on the spot"? Yeah... about that. On 42.23 the server never actually tells the mod who picked up what, so that part just sat there doing nothing, and the slower backup check was the only thing cleaning up after the game. My bad. This one does it properly, plus a few small things from the latest once-over.
+
+#### Fixed
+
+- **Your own pickups get fixed for real.** The second the server says your pickup went through, anything of it still lying on your screen is a ghost, and it's gone. If the game ate a different item instead, the mod asks the server about it and it's back a moment later, right where the server has it in the pile. It only asks when something actually went wrong, so a normal looting run sends nothing extra. If that item was next in line for Take shown, hit Take shown again.
+- **Somebody else's pickup gets fixed faster.** While you're looking at the ground, or at Proximity Inventory's container, an item the game took off your screen by mistake comes back within a second or two instead of five. Ghosts still wait for a second look before they go, because some mods park their own stuff on the ground for a moment and I'm not deleting that.
+- **Take shown takes your starred stuff off corpses and out of bags.** Loot your own corpse and Take shown left all your starred gear on the body. Vanilla Loot All takes it, so now the grid does too, Shift+click and friends included. Starred stuff in your own bags still stays put when you Store shown, Drop or bulk-move, same as vanilla Transfer All.
+- **Occupied seats say Occupied.** A car seat with somebody's ass on it now tells you why your stuff won't go there, same as vanilla.
+- **No dropping through a shut car window.** Drop shown and the drop key happily threw your stuff out of a closed car. Now the window has to be open, same as dragging it out.
+- **The log tells the truth.** The ground line said "after it was picked up" even when another mod just swept the twigs away. It says what actually happened now.
+
+Heads up for server owners - the server and every player need 1.5.3, or joining fails the mod check. Restart the server after the update.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.5.2 - Ghost stories
 
