@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3838717919) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.5.0, for Build 42
+**On the Workshop right now:** 1.5.1, for Build 42
 
 ---
 
@@ -102,6 +102,14 @@ Project RV Interior puts the ['86 Oshkosh P19A](https://steamcommunity.com/share
 ---
 
 ## Change notes
+
+### 1.5.1 - lights on downstairs
+
+- **The Double Decker Bus has power on both floors.** The generator sits on the roof, and with LG Extended Electricity a generator only reaches one floor up and one floor down. So upstairs had a microwave, and downstairs had... ambiance. There's a second generator now, tucked away outside where nobody has to look at it. Same thing if your server turned the vertical generator range down to 1 itself.
+- Already got a bus with a room? Get out, get back in, give it about 20 seconds, and flip the light switch by the stairs. Nothing in there gets touched.
+- It runs off the bus's battery like every other RV, so a dead battery still means sitting in the dark.
+
+If anything feels off, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.5.0 - the Double Decker Bus gets an upstairs
 
