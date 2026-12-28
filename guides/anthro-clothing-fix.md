@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3837727926) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.2.2, for Build 42
+**On the Workshop right now:** 1.3.0, for Build 42
 
 ---
 
@@ -71,6 +71,17 @@ New in 1.2.0, on the page "Father Maow's Anthro Clothing Fix". On a server, the 
 | Hidden Helpers for Painted Clothes | On | Off - no helpers at all, and everyone loses the ones they wear within a second of playing. The masks for modelled clothes keep working. |
 | Guess Unknown Modded Tops | On | On - modded tops this patch has no measurements for, which take blood on both upper arms, also hide the fur chest and shoulders. Off - no guessing, so open or partial tops can't leave see-through gaps, but closed ones patch through. |
 
+## Fur color
+
+New in 1.3.0. Right-click anywhere while you're an anthro and pick **Fur Color...**.
+
+- **Red, green and blue sliders** (0-255), a **hex box** for #RRGGBB (or #RGB), and a swatch.
+- **Live preview** - your character wears the colour while the window is open. That's on your screen only until you hit **Apply**.
+- **Apply** makes it yours for everyone. **Reset** goes back to your natural fur. **Close** without Apply puts back what you had.
+- It sticks through relogs, species changes and washes (Anthro Survivors swaps in a fresh fur item for both, and the colour goes straight back on).
+- How it looks - it's a tint over your fur's own texture, the same way the game colours a dyed shirt. Stripes, spots and markings stay; the whole fur, eyes and nose included, gets multiplied by the colour. So it can only darken. White is your natural fur, pale colours on light furs look the most natural, strong ones look painted, and a dark fur barely changes.
+- Anyone wearing a fur can use it for their own fur. Humans don't get the entry.
+
 ## The MauzyMice add-on
 
 This Workshop item has a second mod in it - **Father Maow's Anthro Clothing Fix - MauzyMice**. It gives masks to both the male and the female MauzyMice body. It needs Anthro Survivors, [Father Maow's MauzyMice B42 Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3835892769) and the main patch. The female body comes from version 1.1 of the MauzyMice patch, and since MauzyMice patch 1.2, female MauzyMice made before that get the female body on their next login.
@@ -102,7 +113,7 @@ Masks can do a lot. They cannot do everything.
 - Server and every player need it, because each player's game draws every other character with its own copy.
 - Add the patch to Mods= and WorkshopItems= next to Anthro Survivors, plus the MauzyMice add-on and the MauzyMice patch if your server runs MauzyMice.
 - The server puts the helpers on and takes them off (checked for each player about every 15 ticks) and sends them to everyone, so you all look the same to each other.
-- Server and players must run the same version. 1.2.2 changed the helper data, so update the server and players together. The MauzyMice add-on has a tiny script of its own since 1.2.0, so keep it in Mods= next to the main patch like before.
+- Server and players must run the same version. 1.3.0 changed the scripts, so update the server and players together. The MauzyMice add-on has a tiny script of its own since 1.2.0, so keep it in Mods= next to the main patch like before.
 - Anthro Survivors turns off species choice in character creation in Build 42 multiplayer. You pick your species in the window that opens after you spawn.
 
 ## Saves
@@ -126,6 +137,20 @@ Anthro Survivors by Wolf and Jackal. MauzyMice by MAUZYMICE. Clothing patch by o
 ---
 
 ## Change notes
+
+### 1.3.0 - Paint job
+
+Your fur can be any colour you like now. Well, nearly any.
+
+- Right-click anywhere and pick **Fur Color...** Red, green and blue sliders, a hex box if you know your #RRGGBB, and a swatch. Your character shows the colour while you play with it, nobody else sees it until you hit Apply.
+- Apply makes it yours for everyone on the server. Reset takes you back to your natural fur. Close without Apply puts back what you had.
+- It sticks. Relogs, species changes, washing your fur - the colour comes back on its own.
+- It's a tint laid over your fur's own pattern, so stripes and spots stay. That also means it can only darken, never lighten - pale colours on a light fur look best, and a black wolf won't go pink no matter how hard you try.
+- Tarkov Drip Collection dropped another pile of gear on December 23rd, and the helpers know it now too - most of the new armour and rigs hide your belly fur under them. Nothing that already had helpers changed.
+
+Multiplayer - the scripts changed, so update the server and players together.
+
+If anything breaks, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.2.2 - Ghillie suits and Tarkov's new gear
 

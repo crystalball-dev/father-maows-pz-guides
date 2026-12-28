@@ -17,12 +17,12 @@ Steam only gives a Workshop page 8,000 characters, and some of these mods have w
 | Father Maow's Survivor Radio | 1.2.2 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835794544) | [Full guide](guides/survivor-radio.md) |
 | Father Maow's Zamazon Overhaul | 1.2.7 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466632) | [Page](guides/zamazon-overhaul.md) |
 | Father Maow's Bad Trip for N&C's Narcotics | 2.1.2 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3624765239) | [Full guide](guides/bad-trip.md) |
-| Father Maow's Anthro Clothing Fix | 1.2.2 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3837727926) | [Full guide](guides/anthro-clothing-fix.md) |
+| Father Maow's Anthro Clothing Fix | 1.3.0 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3837727926) | [Full guide](guides/anthro-clothing-fix.md) |
 | Father Maow's MauzyMice B42 Patch | 1.2 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835892769) | [Page](guides/mauzymice-b42-patch.md) |
 | Father Maow's Beyond Ten Journal Bridge | 1.2.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3843929808) | [Page](guides/beyond-ten-journal-bridge.md) |
 | Father Maow's ETW Journal Bridge | 1.2.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847414106) | [Page](guides/etw-journal-bridge.md) |
 | Father Maow's Carry Weight Trait Fix | 1.0.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848378007) | [Page](guides/carry-weight-trait-fix.md) |
-| Father Maow's RV Interior x Real USA Patch | 1.5.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838717919) | [Page](guides/rv-interior-real-usa-patch.md) |
+| Father Maow's RV Interior x Real USA Patch | 1.5.3 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3838717919) | [Page](guides/rv-interior-real-usa-patch.md) |
 | Father Maow's Cars Pass Through Animals | 1.0.4 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850466819) | [Page](guides/cars-pass-through-animals.md) |
 | Father Maow's Equip Loop Fix | 1.1.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847962417) | [Page](guides/equip-loop-fix.md) |
 | Father Maow's Horde Performance | 1.0.1 | [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857534942) | [Page](guides/horde-performance.md) |

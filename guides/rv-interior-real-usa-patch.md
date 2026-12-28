@@ -2,7 +2,7 @@
 
 [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3838717919) - [All mods](../README.md) - [Discord](https://discord.gg/Wvm37bZ3mD) (my @ is ojinyx)
 
-**On the Workshop right now:** 1.5.1, for Build 42
+**On the Workshop right now:** 1.5.3, for Build 42
 
 ---
 
@@ -102,6 +102,23 @@ Project RV Interior puts the ['86 Oshkosh P19A](https://steamcommunity.com/share
 ---
 
 ## Change notes
+
+### 1.5.3 - no squatters in your RV
+
+- **A-Life NPCs stay out of RV interiors.** Project A-Life plans its groups around wherever you're standing, and its own RV Interior support only knows the Kentucky rooms. On Real USA it figured you were standing in your RV room, so it dropped groups out past the edge of the map right next to everybody's campers, and even wrote RV rooms down as homes worth raiding. Now, as far as A-Life is concerned, you're outside with your RV, and that's where its stuff happens.
+- Any A-Life stragglers already hanging around out there get sent back to A-Life, and every RV room it had down as somebody's home is forgotten. Your companions are left alone.
+- **No more zombie roommates.** The game sometimes drops a zombie into a room the first time it loads, and A-Life NPC bodies could get left behind out there as plain zombies. While anyone is in an RV room, every zombie in the RV area gets removed on the spot. A zombie that used to be a player gets put down instead, so their body and their gear stay put.
+- No A-Life on your server? The zombie part works anyway.
+- Coming straight from 1.5.1? This also has the 1.5.2 fix, the Double Decker Bus's mechanics screen stays open now.
+
+If anything feels off, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
+
+### 1.5.2 - the bus gets its mechanics screen back
+
+- **The mechanics screen on the Double Decker Bus stays open.** If you're an admin and opened it from out in front of the bus, it popped up, flashed, and fucked right off. The game closes that screen when you're more than 6 tiles from the middle of a vehicle, and this thing is nearly 8 tiles long. Now it counts from the end of the bus instead.
+- Works on any map, Kentucky included. Every other vehicle is left alone.
+
+If anything feels off, hit me up on Discord (my @ is ojinyx, or join the server at [discord.gg/Wvm37bZ3mD](https://discord.gg/Wvm37bZ3mD)).
 
 ### 1.5.1 - lights on downstairs
 
